@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Safeverse Ergonomía</title>
+<meta name="description" content="Evaluación ergonómica del trabajo agrícola de temporada a partir de una foto, procesada en el celular.">
+<meta name="theme-color" content="#0B1E34">
+<link rel="icon" href="logo-safeverse.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="solo-ergo acceso-listo">
+<!-- Las pantallas de ergonomía las agrega mod-ergonomia.js; el informe usa los mismos ids que Safeverse. -->
+<section id="reporte" class="pantalla claro" aria-labelledby="t-reporte">
+  <header class="cabecera">
+    <button class="icono volver" data-ir aria-label="Volver"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <h2 id="t-reporte">Informe</h2><span></span>
+  </header>
+  <iframe id="marco-reporte" title="Informe ergonómico"></iframe>
+  <div class="pie-fijo acciones-reporte">
+    <button id="btn-compartir" class="btn primario">Compartir</button>
+    <button id="btn-pdf" class="btn">Guardar PDF</button>
+    <button id="btn-html" class="btn">HTML</button>
+    <button id="btn-json" class="btn">JSON</button>
+    <button id="btn-csv" class="btn">CSV</button>
+  </div>
+</section>
+<div id="toast" class="toast" role="status"></div>
+<noscript>Esta aplicación necesita JavaScript.</noscript>
+<script type="module" src="mod-ergonomia.js"></script>
+</body>
+</html>
